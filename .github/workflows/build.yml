@@ -21,12 +21,12 @@ jobs:
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
-        with:
+        with: unzip -q VISUALS-1.0-source.zip -d source
           gradle-version: '9.2.1
                    '
 
       - name: Extract project
-        run: unzip -q VISUALS-1.0-source.zip -d source
+        run: 
 
       - name: Build mod
         working-directory: source/VISUALS-1.0
