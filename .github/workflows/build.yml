@@ -17,16 +17,15 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 21
+          java-version: '21'
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
-        with: unzip -q VISUALS-1.0-source.zip -d source
-          gradle-version: '9.2.1
-                   '
+        with:
+          gradle-version: '9.2.1'
 
       - name: Extract project
-        run: 
+        run: unzip -oq VISUALS-1.0-source.zip -d source
 
       - name: Build mod
         working-directory: source/VISUALS-1.0
